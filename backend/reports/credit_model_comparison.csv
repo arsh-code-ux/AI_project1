@@ -1,0 +1,4 @@
+version,dataset,algorithm,train_size,test_size,accuracy,precision,recall,f1_score,roc_auc,confusion_matrix,best_parameters
+V1,Synthetic bank loan applicant dataset,Logistic Regression,4000,1000,0.749,0.807799442896936,0.836940836940837,0.8221119773210489,0.7868729171660768,"[[169, 138], [113, 580]]",{}
+V2,Synthetic bank loan applicant dataset,Logistic Regression,4000,1000,0.788,0.9111111111111111,0.7691197691197691,0.8341158059467919,0.881885396543377,"[[255, 52], [160, 533]]",{}
+V3,Synthetic bank loan applicant dataset,Tuned Gradient Boosting,4000,1000,0.809,0.8486111111111111,0.8816738816738817,0.86482661004954,0.8743813190067261,"[[198, 109], [82, 611]]","{'classifier__learning_rate': 0.05, 'classifier__max_depth': 2, 'classifier__n_estimators': 150}"

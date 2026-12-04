@@ -1,0 +1,58 @@
+{
+    "version": "V1",
+    "algorithm": "Logistic Regression",
+    "dataset": "Original raw Telco Customer Churn dataset",
+    "preprocessing": [
+        "Removed customerID",
+        "Converted TotalCharges to numeric",
+        "Median imputation for numerical missing values",
+        "Most frequent imputation for categorical missing values",
+        "One-Hot Encoding for categorical features",
+        "No feature scaling",
+        "No feature engineering"
+    ],
+    "train_size": 5634,
+    "test_size": 1409,
+    "accuracy": 0.8069552874378992,
+    "precision": 0.660377358490566,
+    "recall": 0.5614973262032086,
+    "f1_score": 0.6069364161849711,
+    "roc_auc": 0.8421013201064352,
+    "confusion_matrix": [
+        [
+            927,
+            108
+        ],
+        [
+            164,
+            210
+        ]
+    ],
+    "classification_report": {
+        "No Churn": {
+            "precision": 0.84967919340055,
+            "recall": 0.8956521739130435,
+            "f1-score": 0.8720602069614299,
+            "support": 1035.0
+        },
+        "Churn": {
+            "precision": 0.660377358490566,
+            "recall": 0.5614973262032086,
+            "f1-score": 0.6069364161849711,
+            "support": 374.0
+        },
+        "accuracy": 0.8069552874378992,
+        "macro avg": {
+            "precision": 0.755028275945558,
+            "recall": 0.7285747500581261,
+            "f1-score": 0.7394983115732006,
+            "support": 1409.0
+        },
+        "weighted avg": {
+            "precision": 0.7994315807274954,
+            "recall": 0.8069552874378992,
+            "f1-score": 0.8016866812336829,
+            "support": 1409.0
+        }
+    }
+}
